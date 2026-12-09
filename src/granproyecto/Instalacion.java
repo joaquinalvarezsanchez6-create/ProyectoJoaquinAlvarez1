@@ -45,7 +45,7 @@ public class Instalacion {
             System.out.println("Error");
         }
     }
-    public void setPrecioH(String precioH) {
+    public void setPrecioH(String precioH2) {
         if (precioH != null && !precioH2.trim().isEmpty()) {
             this.precioH = precioH2;
             System.out.println("Precio por hora: " + this.precioH);
